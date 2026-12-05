@@ -143,9 +143,18 @@ OpenSpec Explore remains a thinking and discovery mode; it does not implement ap
 
 ## Development
 
-Run the automated tests:
+Run the automated tests (fully offline, no Jira connection needed):
 
     npm test
+
+Verify Jira authentication separately (makes a live API call):
+
+    npm run jira:check
+
+Inspect which fields a Jira issue actually exposes (useful for
+discovering Epic Link and custom fields on your instance):
+
+    node src/jira/inspect-fields.js SCRUM-6
 
 Run the CLI:
 
@@ -159,13 +168,15 @@ Run the CLI:
         issue-service.js
         field-resolver.js
         inspect-fields.js
-        test-connection.js
       normalizers/
         adf-to-markdown.js
       output/
         context-generator.js
         file-writer.js
       cli.js
+
+    scripts/
+      jira-connection-check.js
 
     test/
       adf-to-markdown.test.js
@@ -176,6 +187,19 @@ Run the CLI:
       skills/
         jira-import/
           SKILL.md
+
+    docs/
+      implementation-guide.md
+      openspec-integration.md
+
+## Documentation
+
+- `docs/implementation-guide.md` — step-by-step walkthrough for
+  rebuilding this utility: each module's responsibility, the Jira
+  API decisions, and the testing strategy.
+- `docs/openspec-integration.md` — how the CLI, Agent Skill, and
+  Windsurf workflow connect to OpenSpec exploration, plus verified
+  behaviors and known limits.
 
 ## Security and Data Handling
 
