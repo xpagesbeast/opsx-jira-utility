@@ -11,7 +11,7 @@
     "jira:check": "node scripts/jira-connection-check.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Slobodan Lohja",
   "license": "MIT",
   "type": "module",
   "dependencies": {

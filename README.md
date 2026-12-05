@@ -219,4 +219,5 @@ Future enhancements may include multiple related Stories, richer Jira field mapp
 
 ## License
 
-MIT
+[MIT](LICENSE) — free to use, modify and distribute with attribution.
+See the `LICENSE` file for the full text.
