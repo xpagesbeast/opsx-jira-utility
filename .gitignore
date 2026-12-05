@@ -19,3 +19,10 @@ coverage/
 
 # Generated Jira context
 .openspec/jira/
+
+# Presentation binaries (contain real Jira domain/name in screenshots)
+*.key
+*.pptx
+
+# Local-only tooling (kept on this machine, not published)
+docs/build-linkedin-deck.py
