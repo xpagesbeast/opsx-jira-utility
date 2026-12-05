@@ -1,0 +1,20 @@
+{
+  "bin": {
+    "opsx-jira": "./src/cli.js"
+  },
+  "name": "opsx-jira-utility",
+  "version": "0.1.0",
+  "description": "Jira Story and Epic ingestion for OpenSpec exploration",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js",
+    "jira:check": "node scripts/jira-connection-check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
