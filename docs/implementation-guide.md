@@ -1,5 +1,7 @@
 # Implementation Guide
 
+**Author:** [Slobodan Lohja](https://github.com/xpagesbeast) · MIT License
+
 How to build the same Jira-to-OpenSpec context generator from scratch.
 Each stage lists what it does, the decisions that matter, and the module
 that owns it in this repository.

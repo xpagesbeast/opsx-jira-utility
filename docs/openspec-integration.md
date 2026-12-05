@@ -1,5 +1,7 @@
 # OpenSpec Integration
 
+**Author:** [Slobodan Lohja](https://github.com/xpagesbeast) · MIT License
+
 How a Jira Story becomes input to an OpenSpec exploration session — the
 end-to-end flow, what each layer owns, and the verified behaviors.
 

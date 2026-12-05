@@ -1,9 +1,10 @@
 # OPSX Jira Utility --- Session Archive
 
+**Author:** [Slobodan Lohja](https://github.com/xpagesbeast) · MIT License\
 **Archive date:** December 5, 2026\
 **Project:** `opsx-jira-utility`\
 **Release created:** `v0.1.0`\
-**Git commit:** `0f00dd43be627479ab935f4035cab84639743019`
+**Git commit:** `0ab1bf7` (initial release; history rewritten post-tag to normalize author identity — original SHA `0f00dd43` superseded)
 
 > **Scope note:** This is a consolidated Markdown archive of the project
 > work and decisions available in this conversation context. It
